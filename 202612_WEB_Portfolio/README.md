@@ -1,6 +1,6 @@
 # 202612_WEB_Portfolio
 
-Web personal de Sebastian Skit Mangueira. Es pilota un petit satèl·lit i s'aterra a cada planeta per veure un projecte i jugar-hi.
+CV web de Sebastian Skit Mangueira: experiència, formació i habilitats en una sola pàgina fàcil de llegir.
 
 ## Com obrir-la
 
@@ -17,12 +17,9 @@ Web: <https://sebastianskit.github.io/202612_CLAUDE/202612_WEB_Portfolio/>
 
 | Fitxer | Contingut |
 |---|---|
-| `index.html` | Pàgina i CV resumit |
-| `style.css` | Estils |
-| `world.js` | Textos dels planetes, mapa i navegació |
-| `toys.js` | Un minijoc per planeta |
-| `art.js` | Colors i dibuixos |
+| `index.html` | Tot el contingut |
+| `style.css` | Estils, també per imprimir o desar en PDF |
 | `photo.png` | Foto |
 | `manifest.webmanifest`, `icon-*.png` | Icona i mode app |
 
-Per canviar un text, edita la llista `J` al principi de `world.js`. El CV resumit és a `index.html` i a la llista `jobs` de `world.js`.
+Per canviar un text, edita `index.html`. La primera versió, amb planetes i minijocs, és a l’etiqueta `v1-interactiva`.

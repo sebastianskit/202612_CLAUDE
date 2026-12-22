@@ -6,7 +6,7 @@ Projectes i experiments fets amb Claude. Cada projecte viu a la seva carpeta i �
 
 | Carpeta | Contingut |
 |---|---|
-| [`202612_WEB_Portfolio/`](202612_WEB_Portfolio) | Web personal interactiva: un univers de nou planetes, un per projecte, cadascun amb un minijoc |
+| [`202612_WEB_Portfolio/`](202612_WEB_Portfolio) | CV web: experiència, formació i habilitats en una pàgina |
 
 ## Com treballar
 

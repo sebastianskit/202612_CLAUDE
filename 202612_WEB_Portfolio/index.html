@@ -1,69 +1,157 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sebastian Skit Mangueira</title>
-<meta name="description" content="Telecommunication engineer in Barcelona. Fly a tiny satellite through satellites, quantum keys, Earth observation and radio.">
+<meta name="description" content="Telecommunication engineer in Barcelona. Satellite software, quantum communications and Earth observation.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-180.png">
-<meta name="theme-color" content="#e2381c">
+<meta name="theme-color" content="#1f3fd6">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Skit">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="Sebastian Skit Mangueira">
-<meta property="og:description" content="Fly a tiny satellite through nine planets, one per project.">
+<meta property="og:description" content="Telecommunication engineer in Barcelona. Satellite software, quantum communications and Earth observation.">
 <meta property="og:image" content="https://sebastianskit.github.io/202612_CLAUDE/202612_WEB_Portfolio/icon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Familjen+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1 class="sr">Sebastian Skit Mangueira, telecommunication engineer</h1>
-<canvas id="space" aria-hidden="true"></canvas>
 
-<header id="top">
-  <button id="skillsBtn" aria-expanded="false" aria-controls="skills">Skills</button>
-  <button id="cvBtn" class="solid">CV in 30 seconds</button>
-</header>
-<div id="skills" hidden></div>
-
-<p id="hint">Drag anywhere to fly, or pick a planet below</p>
-<button id="land" hidden></button>
-<nav id="dock" aria-label="Planets"></nav>
-
-<main id="scene" hidden tabindex="-1"></main>
-
-<dialog id="cv" aria-labelledby="cvTitle">
-  <button id="cvClose">Close</button>
-  <h2 id="cvTitle">Sebastian Skit Mangueira</h2>
-  <p class="lead">Telecommunication engineer in Barcelona. I have worked on satellite software, quantum communications, Earth observation and the business side of deep tech.</p>
-  <div class="cols">
-    <section>
-      <h3>Experience</h3>
-      <dl id="cvJobs"></dl>
-    </section>
-    <section>
-      <h3>Education</h3>
-      <dl>
-        <dt>Master in Telecommunication Engineering, UPC</dt><dd>February 2026 to present. Honors in Telecommunication Systems Fundamentals.</dd>
-        <dt>Bachelor in Telecommunication Technologies and Services Engineering, UPC</dt><dd>September 2020 to June 2025.</dd>
-      </dl>
-      <h3>Skills</h3>
-      <p>Python, C, Java, Bash, MATLAB, Git, Linux and Docker, GDAL, databases, antenna design, SNR and link budgets, satellite systems modelling.</p>
-      <h3>Languages</h3>
-      <p>Polish, Spanish and Catalan (native). English (fluent, B2).</p>
-      <h3>Contact</h3>
-      <p><a href="mailto:sebastianskit@gmail.com">sebastianskit@gmail.com</a><br><a href="https://www.linkedin.com/in/sebastianskitmangueira" target="_blank" rel="noopener">LinkedIn</a></p>
-    </section>
+<header>
+  <svg class="sky" viewBox="0 0 1200 520" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <circle cx="1010" cy="900" r="620" fill="#1a35b8"/>
+    <circle cx="1010" cy="900" r="520" fill="#162d9e"/>
+    <circle cx="1010" cy="900" r="730" fill="none" stroke="#6f88f5" stroke-width="1.5" stroke-dasharray="2 9" stroke-linecap="round"/>
+  </svg>
+  <div class="wrap">
+    <nav aria-label="Sections">
+      <a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a>
+    </nav>
+    <div class="intro">
+      <div>
+        <h1>Sebastian Skit Mangueira</h1>
+        <p class="lead">Telecommunication engineer in Barcelona. I have worked on satellite image processing, quantum communications and innovation in the space and IoT sectors.</p>
+        <p class="contact">
+          <a class="main" href="mailto:sebastianskit@gmail.com">sebastianskit@gmail.com</a>
+          <a href="https://www.linkedin.com/in/sebastianskitmangueira" target="_blank" rel="noopener">LinkedIn</a>
+          <button type="button" id="pdf">Save as PDF</button>
+        </p>
+      </div>
+      <img src="photo.png" width="265" height="268" alt="Sebastian Skit Mangueira">
+    </div>
   </div>
-</dialog>
-<div id="toast" role="status"></div>
-<noscript><p style="position:fixed;inset:auto 16px 16px;background:#fff;padding:16px">This universe needs JavaScript. Contact: sebastianskit@gmail.com</p></noscript>
-<script src="art.js"></script>
-<script src="toys.js"></script>
-<script src="world.js"></script>
+</header>
+
+<main class="wrap">
+
+<section id="experience">
+  <h2>Experience</h2>
+
+  <article>
+    <div class="when"><p>Nov 2025 – Jul 2026</p><p>Barcelona</p></div>
+    <div>
+      <h3>Ground Segment Intern</h3>
+      <p class="org">Telespazio Ibérica <span>Space services company</span></p>
+      <ul>
+        <li>Worked on a Python processor that removes the effect of the atmosphere from satellite images, so they show the real colour of the ground (Level 2A).</li>
+        <li>Ran and debugged the processing pipeline on Linux and Docker.</li>
+        <li>Used GDAL tools, STAC metadata and RPC files, sharing code through Git in a team with several branches.</li>
+      </ul>
+      <p class="tools">Python, Linux, Docker, GDAL, Git</p>
+    </div>
+  </article>
+
+  <article>
+    <div class="when"><p>Mar 2025 – Nov 2025</p><p>Barcelona</p></div>
+    <div>
+      <h3>Quantum Networks Researcher</h3>
+      <p class="org">i2CAT Foundation <span>Research centre, Space Communications group</span></p>
+      <ul>
+        <li>Studied quantum key distribution (QKD): using light to share encryption keys that cannot be copied without being noticed.</li>
+        <li>Compared three families of protocols (entanglement-based, twin-field and memory-assisted) in different environments.</li>
+        <li>Simulated their performance in MATLAB and Python, and worked on adding them to i2CAT’s tool for satellite and optical links.</li>
+      </ul>
+      <p class="tools">MATLAB, Python, link analysis</p>
+    </div>
+  </article>
+
+  <article>
+    <div class="when"><p>Nov 2024 – Mar 2025</p><p>Barcelona</p></div>
+    <div>
+      <h3>Business Manager Intern</h3>
+      <p class="org">i2CAT Foundation <span>Research centre, Innovation Business Development</span></p>
+      <ul>
+        <li>Supported the Digital Catalonia Alliance, which brings together technology companies in Catalonia, in its IoT and New Space communities.</li>
+        <li>Managed the CRM, interviewed companies and wrote reports from the data.</li>
+        <li>Organised matchmaking activities between companies, took part in events and did market research.</li>
+      </ul>
+      <p class="tools">CRM, market research, reporting, events</p>
+    </div>
+  </article>
+
+  <article>
+    <div class="when"><p>Feb 2024 – Jun 2024</p><p>Barcelona</p></div>
+    <div>
+      <h3>Research Student</h3>
+      <p class="org">UPC NanoSat Lab <span>University lab that builds small satellites</span></p>
+      <ul>
+        <li>Worked on a PocketQube, a satellite that fits in one hand, on the part that lets satellites share data with each other.</li>
+        <li>Translated that software into C and integrated it with LoRa radio boards.</li>
+      </ul>
+      <p class="tools">C, embedded systems, LoRa</p>
+    </div>
+  </article>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+
+  <article>
+    <div class="when"><p>Feb 2026 – present</p><p>Barcelona</p></div>
+    <div>
+      <h3>Master in Telecommunication Engineering</h3>
+      <p class="org">Universitat Politècnica de Catalunya (UPC)</p>
+      <p>Honors in Telecommunication Systems Fundamentals.</p>
+      <h4>Course projects</h4>
+      <dl>
+        <div><dt>Radio file transfer</dt><dd>Sending files between two Raspberry Pi boards over 2.4 GHz radio, without WiFi.</dd></div>
+        <div><dt>Heart rate sensor</dt><dd>A circuit and signal processing that read the pulse from a fingertip with light.</dd></div>
+        <div><dt>WorkCube</dt><dd>A business plan for renting office phone booths by the month.</dd></div>
+      </dl>
+    </div>
+  </article>
+
+  <article>
+    <div class="when"><p>Sep 2020 – Jun 2025</p><p>Barcelona</p></div>
+    <div>
+      <h3>Bachelor in Telecommunication Technologies and Services Engineering</h3>
+      <p class="org">Universitat Politècnica de Catalunya (UPC)</p>
+      <p>Thesis on quantum key distribution, linked to my research at i2CAT.</p>
+    </div>
+  </article>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <div><dt>Programming</dt><dd>Python, C, Java, Bash, MATLAB</dd></div>
+    <div><dt>Tools</dt><dd>Git, Linux, Docker, GDAL, databases</dd></div>
+    <div><dt>Telecommunications</dt><dd>Antenna design, link budgets, signal-to-noise optimisation, satellite systems modelling</dd></div>
+    <div><dt>Languages</dt><dd>Polish (native), Spanish (native), Catalan (native), English (fluent, B2)</dd></div>
+  </dl>
+</section>
+
+</main>
+
+<footer><div class="wrap">
+  <p>Want to talk? Write to me at <a href="mailto:sebastianskit@gmail.com">sebastianskit@gmail.com</a></p>
+</div></footer>
+
+<script>document.getElementById('pdf').onclick=()=>print()</script>
 </body>
 </html>
